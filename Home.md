@@ -4,4 +4,4 @@ Welcome to the boilerplate repo wiki! This repository is meant for maintaining s
 
 # New Repo CLI
 
-For man pages for `newrepo` please see here.
+For man pages for `newrepo` please [see here](https://github.com/byronmansfield/bp-repo/wiki/New-Repo-Manual).
